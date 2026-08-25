@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Online Examination</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1> Vignan College of Engineering</h1>
+    <p>Online Examination Portal</p>
+</header>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#exam">Examination</a>
+    <a href="#instructions">Instructions</a>
+</nav>
+<section id="home">
+    <h2>Online Examination</h2>
+    <p>
+        Welcome to the online examination portal.
+        Please enter your details and answer all the questions carefully.
+    </p>
+</section>
+<section id="instructions">
+    <h2>Instructions</h2>
+    <ul>
+        <li>Enter your name and roll number.</li>
+        <li>Read every question carefully.</li>
+        <li>Select the correct answer.</li>
+        <li>Attempt all questions.</li>
+        <li>Click Submit after completing the exam.</li>
+    </ul>
+</section>
+<section id="exam">
+    <h2>Student Examination Form</h2>
+    <div id="result"></div>
+    <form id="examForm">
+        <label for="name"> Student Name * </label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+        <label for="roll"> Roll Number * </label>
+        <input type="text" id="roll" placeholder="Enter roll number" required>
+        <label for="branch"> Branch * </label>
+        <select id="branch" required>
+            <option value="">Select Branch</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>MECH</option>
+            <option>CIVIL</option>
+        </select>
+        <h3>Question 1</h3>
+        <p>
+            Which language is used to create the structure of a webpage?
+        </p>
+        <label class="option">
+            <input type="radio" name="q1" value="HTML"> HTML
+        </label>
+        <label class="option">
+            <input type="radio" name="q1" value="CSS"> CSS
+        </label>
+        <label class="option">
+            <input type="radio" name="q1" value="JavaScript"> JavaScript
+        </label>
+        <label class="option">
+            <input type="radio" name="q1" value="Python"> Python
+        </label>
+        <h3>Question 2</h3>
+        <p> Which of the following are programming languages? </p>
+        <label class="option">
+            <input type="checkbox" name="q2" value="Java"> Java
+        </label>
+        <label class="option">
+            <input type="checkbox" name="q2" value="Python"> Python
+        </label>
+        <label class="option">
+            <input type="checkbox" name="q2" value="HTML"> HTML
+        </label>
+        <label class="option">
+            <input type="checkbox" name="q2" value="CSS"> CSS
+        </label>
+        <h3>Question 3</h3>
+        <p> Which tag is used to create a hyperlink? </p>
+        <label class="option">
+            <input type="radio" name="q3" value="a"> &lt;a&gt;
+        </label>
+        <label class="option">
+            <input type="radio" name="q3" value="p"> &lt;p&gt;
+        </label>
+        <label class="option">
+            <input type="radio" name="q3" value="h1"> &lt;h1&gt;
+        </label>
+        <label class="option">
+            <input type="radio" name="q3" value="img"> &lt;img&gt;
+        </label>
+        <h3>Question 4</h3>
+        <p> Which technology is used for styling a webpage? </p>
+        <label class="option">
+            <input type="radio" name="q4" value="CSS"> CSS
+        </label>
+        <label class="option">
+            <input type="radio" name="q4" value="HTML"> HTML
+        </label>
+        <label class="option">
+            <input type="radio" name="q4" value="SQL"> SQL
+        </label>
+        <h3>Question 5</h3>
+        <p> Write one advantage of online examinations. </p>
+        <textarea id="q5" rows="4" placeholder="Enter your answer"></textarea>
+        <div class="buttons">
+            <button type="submit"> Submit Exam </button>
+            <button type="reset"> Reset </button>
+        </div>
+    </form>
+</section>
+<footer>
+    <p>
+        © 2026 Vignan College of Engineering
+    </p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
